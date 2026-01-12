@@ -16,7 +16,7 @@ typedef struct {
     int activo;              // 1 = existe, 0 = eliminado (soft delete)
 } Libro;
 
-//  PROTOTIPOS 
+
 void limpiarBuffer(void);
 int leerEntero(const char *mensaje, int min, int max);
 void leerCadena(const char *mensaje, char *dest, int tam);
@@ -147,7 +147,7 @@ void registrarLibro(Libro libros[], int *n) {
 
     leerCadena("Titulo: ", nuevo.titulo, TITULO_LEN);
     leerCadena("Autor: ", nuevo.autor, AUTOR_LEN);
-    nuevo.anio = leerEntero("Ano de publicacion: ", 0, 2100);
+    nuevo.anio = leerEntero("Ano de publicacion: ", 0, 2026);
 
     // Estado inicial por defecto
     strcpy(nuevo.estado, "Disponible");
